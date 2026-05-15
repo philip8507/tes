@@ -1,0 +1,31 @@
+{
+  "name": "svensk-fintech-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "latest",
+    "next": "14.2.35",
+    "react": "18",
+    "react-dom": "18",
+    "server-only": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "autoprefixer": "latest",
+    "eslint": "8",
+    "eslint-config-next": "14.2.35",
+    "postcss": "latest",
+    "tailwindcss": "3",
+    "typescript": "latest"
+  }
+}
