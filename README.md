@@ -28,8 +28,9 @@ Skapa en `.env.local` från `.env.example` och fyll i Supabase-värden:
 
 ```bash
 SUPABASE_URL="https://din-instans.supabase.co"
-SUPABASE_SERVICE_ROLE_KEY="din-servernyckel"
+SUPABASE_ANON_KEY="din-anon-nyckel"
 ```
 
 Formuläret sparar till tabellen `waitlist_leads` med kolumnerna
-`company_name`, `email` och `monthly_revenue_sek`.
+`company_name`, `email` och `monthly_revenue_sek`. Använd RLS-policy för att
+tillåta säkra inserts från server-side anon-rollen.
