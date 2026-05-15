@@ -1,9 +1,7 @@
 import { z } from "zod";
 
 const requiredText = z
-  .string({
-    required_error: "Fältet är obligatoriskt."
-  })
+  .string("Fältet är obligatoriskt.")
   .trim()
   .min(1, "Fältet är obligatoriskt.");
 
