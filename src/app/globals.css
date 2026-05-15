@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #071013;
+  font-variant-numeric: tabular-nums;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(217, 156, 90, 0.14), transparent 34rem),
+    linear-gradient(135deg, #071013 0%, #0f2f2c 52%, #071013 100%);
+  color: #f7f1e8;
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: rgba(217, 156, 90, 0.35);
+}

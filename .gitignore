@@ -1,0 +1,23 @@
+# dependencies
+node_modules
+
+# next.js
+.next
+out
+tsconfig.tsbuildinfo
+
+# produktion
+build
+
+# miljofiler med hemligheter
+.env
+.env*.local
+
+# loggar
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# systemfiler
+.DS_Store
